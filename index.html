@@ -162,7 +162,8 @@ details > div { padding: 12px 18px 16px 54px; }
   .page { padding: 0; gap: 26px; max-width: none; }
   .reset { display: none; }
   .stage, .shot, .box, .note, .when > div, details, tr { break-inside: avoid; }
-  .stage-head, section > header { break-after: avoid; }
+  .stage-head, section > header { break-after: avoid; break-inside: avoid; }
+  #s6 { break-before: page; }
   details > div { display: block !important; }
   .shots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .roles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -209,6 +210,35 @@ html { scroll-behavior: smooth; }
   </ul>
 </section>
 
+<section id="basics">
+  <header><span class="label">먼저 알기</span><h2>강사가 꼭 구분해 설명할 두 가지</h2><p class="lead">매뉴얼에는 없고 강원교육청 공문(2026. 9. 「AIEP 운영 계획」·「활용 안내」)에만 있는 내용입니다. 참석자가 가장 많이 헷갈립니다.</p></header>
+  <div class="table-wrap"><table>
+    <thead><tr><th>구분</th><th>AIEP (10개 시도 공동개발)</th><th>강원아이로 AI-ro (강원 특화)</th></tr></thead>
+    <tbody>
+      <tr><td class="k">역할</td><td>공통 교육 플랫폼, 바탕</td><td>AIEP 위의 강원교육 특화 서비스</td></tr>
+      <tr><td class="k">계정·인증</td><td>통합인증, 사용자 계정 제공 <b>(오늘 다루는 계정)</b></td><td>AIEP 계정과 연계해 접속</td></tr>
+      <tr><td class="k">주요 기능</td><td>클래스·자료·과제, 수업도구, 에듀테크 연계(구글 에듀+, 네이버 웍스, 캔바, 미리캔버스, 띵커벨, 퀴즈앤, 교과서 출판사 8종)</td><td>통합학습창, AI 적응형·서술형·수능형 평가, AI 진학 컨설팅, 생성형 AI 교원지원 챗봇, AI 시각자료 제작도구</td></tr>
+      <tr><td class="k">연수 순서</td><td><b>우리 50분</b></td><td>다음 50분(수업 설계·업무 비서), 마지막 50분(서·논술형 평가)</td></tr>
+    </tbody>
+  </table></div>
+  <p style="font-size:.9rem;color:var(--muted)">주소는 둘 다 gwedu.kr 하나입니다. 시범 운영 기간 2026. 9. 21. ~ 2027. 2. 28.</p>
+  <div class="grid2">
+    <div class="box" style="border:2px solid #B5414B"><h3>학교 계정관리자 계정 (adm.gwedu.kr)</h3>
+      <p style="font-size:.9rem"><b>꼭 해야 하는 일</b></p>
+      <ul><li><b>학기 등록</b> (클래스 생성의 사전 작업)</li><li>교사 승인·반려</li><li>학생 계정 만들기 (일괄 등록)</li><li>학생 비밀번호 일괄 변경 (강력 추천)</li><li>담임 배정</li></ul>
+      <p style="font-size:.9rem"><b>할 수 있는 일</b></p>
+      <ul><li>에듀테크 노출 여부 설정, 교사 비밀번호 초기화</li><li>진급·전출, 미사용 학생 계정 삭제</li><li>학교 공지, 누가기록 템플릿, 통합일정</li></ul>
+    </div>
+    <div class="box" style="border:2px solid #2B6CB0"><h3>교사 개인 계정 (gwedu.kr · NEIS ID@gwedu.kr)</h3>
+      <p style="font-size:.9rem"><b>할 수 있는 일</b></p>
+      <ul><li>내 클래스 만들기 (학기 등록 뒤에만)</li><li>자료·과제·알림·누가기록</li><li>부교사 등록, LMS 연결, 내 클래스 학생 배정</li><li>내 클래스 학생 비밀번호 바꾸기</li><li>수업꾸러미·수업도구·에듀테크·강원아이로</li></ul>
+      <p style="font-size:.9rem"><b>담임으로 배정되면</b></p>
+      <ul><li>우리반: 알림·누가기록·학생 관리, 배정정보 불러오기</li></ul>
+    </div>
+  </div>
+  <div class="note warn"><b>교사 계정으로는 안 되는 일</b>학기 등록, 교사 승인, 학생 계정 만들기, 담임 배정. 참석자가 이 문제로 막히면 "학교 계정관리자에게 부탁할 일"로 정리해 주세요.</div>
+</section>
+
 <section id="schedule">
   <header><span class="label">일정</span><h2>권역별 운영 일정</h2><p class="lead">권역마다 주강사 1명, 보조강사 1명이 배치됩니다. 참석자는 권역과 관계없이 신청할 수 있어, 다른 지역 선생님이 섞여 있을 수 있습니다.</p></header>
   <div class="table-wrap"><table>
@@ -243,12 +273,13 @@ html { scroll-behavior: smooth; }
   </div>
 
   <article class="stage" id="s1">
-    <div class="stage-head"><span class="time">0′–3′</span><h3>1. 열기: AIEP 소개와 오늘의 목표</h3><div class="chips"><span class="chip">PPT 1–3</span><span class="chip">강의</span></div></div>
+    <div class="stage-head"><span class="time">0′–3′</span><h3>1. 열기: AIEP 소개와 오늘의 목표</h3><div class="chips"><span class="chip">PPT 1–4</span><span class="chip">강의</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
         <li>AIEP = 인공지능 맞춤형 교수학습 플랫폼, 강원 주소 <b>gwedu.kr</b></li>
+        <li><b>AIEP와 강원아이로 구분</b>(PPT 4): AIEP는 10개 시도 공통 바탕(계정·클래스·에듀테크), 강원아이로는 그 위 강원 특화 서비스(통합학습창·AI 평가·진학·교원지원 챗봇). 지금 50분 = AIEP, 다음 두 시간 = 강원아이로</li>
         <li>오늘 50분 순서와 "로그인 → 클래스 1개"라는 목표 안내</li>
-        <li>안내 페이지 QR(PPT 29장)을 미리 띄워 열어 두게 하기</li>
+        <li>안내 페이지 QR(PPT 36장)을 미리 띄워 열어 두게 하기</li>
       </ul>
       <div class="say"><b>말하기 요지</b>오늘 만든 계정과 클래스를 다음 두 시간에도 그대로 씁니다. 지금 로그인이 안 되는 분은 손을 들어 주세요.</div></div>
       <div><span class="role">보조강사</span><ul>
@@ -259,13 +290,13 @@ html { scroll-behavior: smooth; }
   </article>
 
   <article class="stage" id="s2">
-    <div class="stage-head"><span class="time">3′–10′</span><h3>2. 접속·로그인</h3><div class="chips"><span class="chip">PPT 4–7</span><span class="chip lab">실습 ①</span></div></div>
+    <div class="stage-head"><span class="time">3′–10′</span><h3>2. 접속·로그인</h3><div class="chips"><span class="chip">PPT 5–8</span><span class="chip lab">실습 ①</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
-        <li>가입 조건: 교원·교직원만, EPKI·GPKI 본인 확인, <b>학교관리자 승인 후</b> 사용</li>
+        <li>가입 조건: 교원만, 민간·공인인증 후 <b>학교 계정관리자 승인</b>을 받아야 사용. 교사 아이디 = <b>NEIS ID@gwedu.kr</b></li>
         <li>로그인 방법: 간편인증 · 공동인증서 · 아이디·비밀번호</li>
         <li>아이디 찾기(휴대전화), 비밀번호 재설정(인증서) 위치 보여 주기</li>
-        <li>전원 로그인 확인: "왼쪽에 '내 클래스'가 보이면 손을 내려 주세요"</li>
+        <li>전원 로그인 확인: "왼쪽 메뉴나 오른쪽 위 ≡(전체 메뉴)에 '내 클래스'가 보이면 손을 내려 주세요"</li>
       </ul>
       <div class="say"><b>말하기 요지</b>화면 그림이 다른 시도 매뉴얼과 조금 달라 보여도 괜찮습니다. 여러 교육청이 함께 쓰는 플랫폼이라 첫 화면만 조금씩 다릅니다.</div></div>
       <div><span class="role">보조강사</span><ul>
@@ -278,7 +309,7 @@ html { scroll-behavior: smooth; }
   </article>
 
   <article class="stage" id="s3">
-    <div class="stage-head"><span class="time">10′–18′</span><h3>3. 메인화면과 메뉴, 수업도구</h3><div class="chips"><span class="chip">PPT 8–10</span><span class="chip">따라 하기</span></div></div>
+    <div class="stage-head"><span class="time">10′–18′</span><h3>3. 메인화면과 메뉴, 수업도구</h3><div class="chips"><span class="chip">PPT 9–11</span><span class="chip">따라 하기</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
         <li>메뉴 5개를 하나씩 눌러 보기 (우리반은 담임에게만 보임)</li>
@@ -295,35 +326,40 @@ html { scroll-behavior: smooth; }
   </article>
 
   <article class="stage" id="s4">
-    <div class="stage-head"><span class="time">18′–33′</span><h3>4. 내 클래스 만들기와 운영</h3><div class="chips"><span class="chip">PPT 11–18</span><span class="chip lab">실습 ②</span></div></div>
+    <div class="stage-head"><span class="time">18′–33′</span><h3>4. 내 클래스 만들기와 운영</h3><div class="chips"><span class="chip">PPT 12–20</span><span class="chip lab">실습 ②</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
+        <li><b>먼저(PPT 13)</b>: "현재 진행중인 학기정보가 없어 클래스 만들기가 불가능합니다" 알림이 뜨면 그 학교에 학기가 등록되지 않은 것. 교사 계정으로는 해결 불가 → 옆 선생님 화면으로 따라 하기</li>
         <li>내 클래스 › 클래스 만들기 4단계: 안내 확인 → <b>직접 만들기</b> → 클래스명(30자)·소개(200자) → 학생 배정은 건너뛰고 만들기</li>
         <li>클래스명 예시를 화면에 띄우기: <b>연수용 5학년 사회 클래스</b></li>
         <li>클래스홈 › 자료 › 자료올리기, 과제 › 과제등록(제출 기간) 시연</li>
-        <li>실습 미션 장(PPT 17)을 띄워 두고 10분간 실습</li>
-        <li>마지막 2분: 내 클래스와 우리반 차이(PPT 18)</li>
+        <li>실습 미션 장(PPT 19)을 띄워 두고 10분간 실습</li>
+        <li>마지막 2분: 내 클래스와 우리반 차이(PPT 20)</li>
       </ul>
       <div class="say"><b>말하기 요지</b>다음 시간 수업 설계는 지금 만든 이 클래스에서 합니다. 이름만 넣어도 클래스가 만들어집니다.</div></div>
       <div><span class="role">보조강사</span><ul>
         <li>자리를 돌며 미션 4개(클래스·자료·과제·메인화면 확인) 확인</li>
         <li>빨리 끝난 분께 '더 해보기' 안내: 클래스 알림, 아이콘, 부교사 등록 위치</li>
         <li>LMS 연결은 클래스 만든 뒤 <b>15분</b>이 지나야 된다고 안내</li>
+        <li>학기 알림이 뜬 분의 <b>학교 이름을 메모</b>해 두었다가 5단계 학기 등록 설명 때 짚기</li>
       </ul></div>
     </div>
-    <div class="screens"><span class="role">화면 보기</span><div class="shots"><figure class="shot"><a href="img/06.jpg" target="_blank" rel="noopener"><img src="img/06.jpg" alt="① 안내 확인 → 다음" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>① 안내 확인 → 다음</figcaption></figure><figure class="shot"><a href="img/07.jpg" target="_blank" rel="noopener"><img src="img/07.jpg" alt="② 만들기 방식: 오늘은 직접 만들기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>② 만들기 방식: 오늘은 <b>직접 만들기</b></figcaption></figure><figure class="shot"><a href="img/08.jpg" target="_blank" rel="noopener"><img src="img/08.jpg" alt="③ 클래스명(30자)·소개(200자)" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>③ 클래스명(30자)·소개(200자)</figcaption></figure><figure class="shot"><a href="img/09.jpg" target="_blank" rel="noopener"><img src="img/09.jpg" alt="④ 학생 배정: 오늘은 건너뛰고 만들기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>④ 학생 배정: 오늘은 건너뛰고 만들기</figcaption></figure><figure class="shot"><a href="img/10.jpg" target="_blank" rel="noopener"><img src="img/10.jpg" alt="클래스홈: 자료 · 과제 · 누가기록 탭" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>클래스홈: 자료 · 과제 · 누가기록 탭</figcaption></figure><figure class="shot"><a href="img/11.jpg" target="_blank" rel="noopener"><img src="img/11.jpg" alt="자료 올리기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>자료 올리기</figcaption></figure><figure class="shot"><a href="img/12.jpg" target="_blank" rel="noopener"><img src="img/12.jpg" alt="과제 등록: 아래쪽에서 제출 기간 설정" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>과제 등록: 아래쪽에서 제출 기간 설정</figcaption></figure><figure class="shot"><a href="img/14.jpg" target="_blank" rel="noopener"><img src="img/14.jpg" alt="우리반 홈: 담임에게만 보임" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>우리반 홈: 담임에게만 보임</figcaption></figure></div></div>
+    <div class="screens"><span class="role">화면 보기</span><div class="shots"><figure class="shot"><a href="img/15.jpg" target="_blank" rel="noopener"><img src="img/15.jpg" alt="클래스 만들기에서 학기가 없을 때 뜨는 알림" loading="lazy"></a><figcaption><span class="src gw">강원 화면</span>클래스 만들기에서 학기가 없을 때 뜨는 알림</figcaption></figure><figure class="shot"><a href="img/06.jpg" target="_blank" rel="noopener"><img src="img/06.jpg" alt="① 안내 확인 → 다음" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>① 안내 확인 → 다음</figcaption></figure><figure class="shot"><a href="img/07.jpg" target="_blank" rel="noopener"><img src="img/07.jpg" alt="② 만들기 방식: 오늘은 직접 만들기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>② 만들기 방식: 오늘은 <b>직접 만들기</b></figcaption></figure><figure class="shot"><a href="img/08.jpg" target="_blank" rel="noopener"><img src="img/08.jpg" alt="③ 클래스명(30자)·소개(200자)" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>③ 클래스명(30자)·소개(200자)</figcaption></figure><figure class="shot"><a href="img/09.jpg" target="_blank" rel="noopener"><img src="img/09.jpg" alt="④ 학생 배정: 오늘은 건너뛰고 만들기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>④ 학생 배정: 오늘은 건너뛰고 만들기</figcaption></figure><figure class="shot"><a href="img/10.jpg" target="_blank" rel="noopener"><img src="img/10.jpg" alt="클래스홈: 자료 · 과제 · 누가기록 탭" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>클래스홈: 자료 · 과제 · 누가기록 탭</figcaption></figure><figure class="shot"><a href="img/11.jpg" target="_blank" rel="noopener"><img src="img/11.jpg" alt="자료 올리기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>자료 올리기</figcaption></figure><figure class="shot"><a href="img/12.jpg" target="_blank" rel="noopener"><img src="img/12.jpg" alt="과제 등록: 아래쪽에서 제출 기간 설정" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>과제 등록: 아래쪽에서 제출 기간 설정</figcaption></figure><figure class="shot"><a href="img/14.jpg" target="_blank" rel="noopener"><img src="img/14.jpg" alt="우리반 홈: 담임에게만 보임" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>우리반 홈: 담임에게만 보임</figcaption></figure></div></div>
   </article>
 
   <article class="stage" id="s5">
-    <div class="stage-head"><span class="time">33′–47′</span><h3>5. 학교 계정 관리</h3><div class="chips"><span class="chip">PPT 19–28</span><span class="chip">시연</span></div></div>
+    <div class="stage-head"><span class="time">33′–47′</span><h3>5. 학교 계정 관리</h3><div class="chips"><span class="chip">PPT 21–35</span><span class="chip">시연</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
         <li>계정이 만들어지는 길: 교육청이 학교관리자 계정 배부 → 교사는 직접 가입 후 승인 → <b>학생은 학교관리자가 생성</b></li>
-        <li>관리자포털 OTP: 계정당 OTP 1개, 관리자 계정 공유 불가</li>
+        <li><b>관리자 계정 vs 교사 계정(PPT 23–24)</b>: 학기 등록·교사 승인·학생 계정·담임 배정은 관리자 계정(adm.gwedu.kr)에서만. 교사 계정은 클래스 운영과 내 클래스 학생 관리</li>
+        <li><b>학기 등록(PPT 25–26)</b>: 관리자 페이지 › 학사정보 관리 이동 › 학사 일정 관리 › 학기 정보 추가. <b>등록 후 바로 반영되지 않음</b>(실제 확인). 학기는 지우지 말고 수정</li>
+        <li>관리자 계정: gwedu.kr 관리자 버튼 → adm.gwedu.kr, 아이디·처음 비밀번호는 교육청 관리자 계정 안내 공문. OTP 계정당 1개, 공유 불가</li>
         <li>교사 승인·반려, 전근·퇴직 교사는 본인 직접 탈퇴</li>
-        <li>학생 계정 개별·일괄 등록, 아이디 자동 생성, 처음 비밀번호 = 아이디 + 학년 + 번호</li>
+        <li>학생 계정 개별·일괄 등록. 강원 학생 아이디 = 이름 이니셜+성+숫자@gwedu.kr(예: kw.kim1234@gwedu.kr), 처음 비밀번호 = 아이디 앞부분+학년+출석번호(kw.kim123435) → <b>일괄 변경 강력 추천</b></li>
         <li>규칙 4가지: 졸업까지 계정 하나 / 쓴 계정 삭제 불가 / 전출 즉시 사용 불가 / 신입생 등록은 진급 처리 뒤</li>
-        <li>학생 비밀번호 바꾸기(담임·교과), 담임 배정 조건, 학년 초 체크리스트</li>
+        <li>학생 비밀번호 바꾸기(담임·교과), 담임 배정 조건</li>
+        <li><b>학교가 할 일(PPT 34)</b>: 학교운영위원회 심의(학습지원 소프트웨어), 개인정보 동의서·법정대리인 위임장 취합 보관 → 학년 초 체크리스트(PPT 35)</li>
       </ul>
       <div class="say"><b>말하기 요지</b>학교관리자 한 분이 막히면 학교 전체 수업이 멈춥니다. 관리자가 아닌 선생님도 누구에게 무엇을 부탁할지 알아 두시면 됩니다.</div></div>
       <div><span class="role">보조강사</span><ul>
@@ -332,14 +368,15 @@ html { scroll-behavior: smooth; }
         <li>계정관리자의 개별 질문은 메모해 두었다가 휴식 시간에 답하기</li>
       </ul></div>
     </div>
-    <div class="screens"><span class="role">화면 보기</span><div class="shots"><figure class="shot"><a href="img/21.jpg" target="_blank" rel="noopener"><img src="img/21.jpg" alt="관리자포털 OTP 등록: 앱으로 QR 찍기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>관리자포털 OTP 등록: 앱으로 QR 찍기</figcaption></figure><figure class="shot"><a href="img/22.jpg" target="_blank" rel="noopener"><img src="img/22.jpg" alt="회원관리 › 교사 승인 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>회원관리 › 교사 승인 관리</figcaption></figure><figure class="shot"><a href="img/23.jpg" target="_blank" rel="noopener"><img src="img/23.jpg" alt="회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록</figcaption></figure><figure class="shot"><a href="img/24.jpg" target="_blank" rel="noopener"><img src="img/24.jpg" alt="일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)</figcaption></figure><figure class="shot"><a href="img/25.jpg" target="_blank" rel="noopener"><img src="img/25.jpg" alt="학교 관리 › 담임 배정 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>학교 관리 › 담임 배정 관리</figcaption></figure></div></div>
+    <div class="screens"><span class="role">화면 보기</span><div class="shots"><figure class="shot"><a href="img/26.jpg" target="_blank" rel="noopener"><img src="img/26.jpg" alt="학사정보 관리 › 학사 일정 관리: 오른쪽 위 '학기 정보 설정'" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>학사정보 관리 › 학사 일정 관리: 오른쪽 위 '학기 정보 설정'</figcaption></figure><figure class="shot"><a href="img/27.jpg" target="_blank" rel="noopener"><img src="img/27.jpg" alt="학기 정보 추가 → 제목·시작일·마감일·코드 입력" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>학기 정보 추가 → 제목·시작일·마감일·코드 입력</figcaption></figure><figure class="shot"><a href="img/21.jpg" target="_blank" rel="noopener"><img src="img/21.jpg" alt="관리자포털 OTP 등록: 앱으로 QR 찍기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>관리자포털 OTP 등록: 앱으로 QR 찍기</figcaption></figure><figure class="shot"><a href="img/22.jpg" target="_blank" rel="noopener"><img src="img/22.jpg" alt="회원관리 › 교사 승인 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>회원관리 › 교사 승인 관리</figcaption></figure><figure class="shot"><a href="img/23.jpg" target="_blank" rel="noopener"><img src="img/23.jpg" alt="회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록</figcaption></figure><figure class="shot"><a href="img/24.jpg" target="_blank" rel="noopener"><img src="img/24.jpg" alt="일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)</figcaption></figure><figure class="shot"><a href="img/25.jpg" target="_blank" rel="noopener"><img src="img/25.jpg" alt="학교 관리 › 담임 배정 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 다른 시도</span>학교 관리 › 담임 배정 관리</figcaption></figure></div></div>
   </article>
 
   <article class="stage" id="s6">
-    <div class="stage-head"><span class="time">47′–50′</span><h3>6. 정리와 질문</h3><div class="chips"><span class="chip">PPT 29–30</span><span class="chip">Q&amp;A</span></div></div>
+    <div class="stage-head"><span class="time">47′–50′</span><h3>6. 정리와 질문</h3><div class="chips"><span class="chip">PPT 36–37</span><span class="chip">Q&amp;A</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
-        <li>헬프센터: 이용자매뉴얼, 자주묻는질문, 이용문의</li>
+        <li>헬프센터(오른쪽 위 ≡ › 헬프센터): 이용자매뉴얼, 자주묻는질문, 이용문의</li>
+        <li><b>AIEP 지원센터 1877-1052</b>(평일 09~18시, 12. 31.까지): 계정 발급 오류·접속 불가·비밀번호 초기화·시스템 장애. 교사 문제는 교사 → 학교 계정관리자 → 지원센터 순서</li>
         <li>주소 세 개: gwedu.kr / courseware.gwedu.kr(수업꾸러미 저작도구) / sis.gwedu.kr(학생정보시스템)</li>
         <li>질문 2~3개 받고 다음 순서로 넘기기</li>
       </ul>
@@ -363,6 +400,9 @@ html { scroll-behavior: smooth; }
       <tr><td class="k">아이디를 모른다</td><td>아이디 분실</td><td>첫 화면 '아이디 찾기' → 이름 + 가입 때 적은 휴대전화 번호 → 문자 수신.</td></tr>
       <tr><td class="k">비밀번호를 모른다</td><td>비밀번호 분실</td><td>첫 화면 '비밀번호 재설정' → 이름·아이디 → 간편인증으로 본인 확인. 휴대폰 간편인증 앱이 있으면 현장에서 해결됩니다.</td></tr>
       <tr><td class="k">담임인데 우리반이 없다</td><td>담임 미배정</td><td>학교관리자가 담임 배정을 해야 보입니다. 오늘 실습(내 클래스)에는 지장이 없습니다.</td></tr>
+      <tr><td class="k">클래스 만들기에서<br>'학기정보가 없어' 알림</td><td>학교에 학기 미등록</td><td>교사 계정으로는 해결할 수 없습니다. 옆 선생님 화면으로 따라 하게 하고, 학교 계정관리자가 학사정보 관리 › 학사 일정 관리에서 학기를 등록하도록 안내합니다. <b>등록 후 반영에 시간이 걸립니다.</b></td></tr>
+      <tr><td class="k">왼쪽 메뉴가 짧다</td><td>메뉴가 접혀 있음</td><td>오른쪽 위 <b>≡(전체 메뉴)</b>를 누르면 메뉴 5개가 모두 보입니다. 그래도 내 클래스가 없으면 승인 대기입니다.</td></tr>
+      <tr><td class="k">접속 불가·계정 발급 오류</td><td>시스템·계정 문제</td><td>AIEP 지원센터 <b>1877-1052</b>(평일 09~18시). 원칙은 학교 계정관리자를 거쳐 문의.</td></tr>
       <tr><td class="k">교원 가입이 안 된다</td><td>인증서 발급 불가 신분</td><td>방과후강사·디지털튜터 등 EPKI·GPKI를 받을 수 없는 분은 교원으로 가입할 수 없습니다.</td></tr>
     </tbody>
   </table></div>
@@ -395,6 +435,8 @@ html { scroll-behavior: smooth; }
       <label class="check"><input type="checkbox" id="c2"><span>내 계정으로 gwedu.kr 로그인, 클래스 만들기를 직접 해 보았다</span></label>
       <label class="check"><input type="checkbox" id="c3"><span>시연할 학교관리자 화면을 정했다 (내 학교 관리자 계정 또는 캡처)</span></label>
       <label class="check"><input type="checkbox" id="c4"><span>보조강사와 역할·문제 분류표를 나눠 보았다</span></label>
+      <label class="check"><input type="checkbox" id="c15"><span>시연·실습에 쓸 내 계정의 학교에 <b>학기가 등록·반영</b>되어 클래스 만들기가 된다</span></label>
+      <label class="check"><input type="checkbox" id="c16"><span>주최 측에 참석자 학교의 학기 등록을 미리 안내하는지 확인했다</span></label>
       <label class="check"><input type="checkbox" id="c5"><span>주최 측에 참석자 사전 가입 안내 여부, 연수용 계정 제공 여부를 확인했다</span></label>
     </div>
     <div><h3>당일 1시간 전</h3>
@@ -405,7 +447,7 @@ html { scroll-behavior: smooth; }
       <label class="check"><input type="checkbox" id="c10"><span>시연 화면에 학생·교사 실명이 보이지 않는다</span></label>
     </div>
     <div><h3>시작 직전</h3>
-      <label class="check"><input type="checkbox" id="c11"><span>안내 페이지 QR 장(PPT 29)을 바로 띄울 수 있다</span></label>
+      <label class="check"><input type="checkbox" id="c11"><span>안내 페이지 QR 장(PPT 36)을 바로 띄울 수 있다</span></label>
       <label class="check"><input type="checkbox" id="c12"><span>분반(초·중·고)에 맞춰 클래스명 예시를 바꿨다</span></label>
       <label class="check"><input type="checkbox" id="c13"><span>앞 순서 강사에게 남은 시간을 확인했다</span></label>
       <label class="check"><input type="checkbox" id="c14"><span>다음 순서 강사와 넘길 내용(미완료자)을 정했다</span></label>
@@ -427,9 +469,13 @@ html { scroll-behavior: smooth; }
 <section id="faq">
   <header><span class="label">질문</span><h2>자주 나올 질문과 답</h2></header>
   <div>
+    <details><summary>AIEP와 강원아이로는 다른 사이트인가요?</summary><div>주소는 gwedu.kr 하나입니다. AIEP는 10개 시도교육청 공통 플랫폼(계정·클래스·에듀테크), 강원아이로는 그 위의 강원 특화 서비스(통합학습창, AI 평가, AI 진학 컨설팅, 교원지원 챗봇)입니다. AIEP 계정으로 함께 씁니다.</div></details>
+    <details><summary>클래스 만들기를 누르면 '학기정보가 없다'고 나와요.</summary><div>학교에 이번 학기가 등록되지 않은 것입니다. 학교 계정관리자가 관리자 페이지(adm.gwedu.kr) › 학사정보 관리 이동 › 학사 일정 관리에서 학기 정보를 추가해야 합니다. 등록해도 바로 반영되지 않으니 미리 해 두어야 합니다.</div></details>
+    <details><summary>교사 아이디는 무엇인가요?</summary><div>NEIS 아이디@gwedu.kr 입니다.</div></details>
+    <details><summary>학교운영위원회 심의가 필요한가요?</summary><div>AIEP는 학습지원 소프트웨어로 학교운영위원회 심의 대상입니다(「초·중등교육법」 제29조의2). 서식은 교육청 「AIEP 활용 안내」 공문 붙임에 있습니다. 학생 개인정보 동의서와 법정대리인 위임장(만 14세 미만)도 받아 학교에 보관합니다.</div></details>
     <details><summary>학생도 직접 가입할 수 있나요?</summary><div>아니요. 학생 계정은 학교관리자가 회원관리 › 학생 회원 관리에서 개별 또는 일괄 등록으로 만듭니다.</div></details>
     <details><summary>새 학년마다 학생 계정을 새로 만드나요?</summary><div>아니요. 학생 계정은 졸업까지 하나이며, 진급 처리로 이어 씁니다. 신입생 일괄 등록은 지난 학년도 진급·전출 처리가 끝난 뒤에 됩니다.</div></details>
-    <details><summary>학생 처음 비밀번호는 무엇인가요?</summary><div>아이디 + 학년 + 번호입니다. 예) 아이디 abc, 1학년 2번이면 abc12. 비밀번호 변경 때 '재설정 생략하기'를 고르면 학생이 처음 로그인할 때 새 비밀번호를 정하지 않아도 됩니다.</div></details>
+    <details><summary>학생 처음 비밀번호는 무엇인가요?</summary><div>아이디 앞부분 + 학년 + 출석번호입니다. 예) 3학년 5번 kw.kim1234@gwedu.kr → kw.kim123435. 복잡하므로 학교 계정관리자의 비밀번호 일괄 변경을 강력히 권합니다. 비밀번호 변경 때 '재설정 생략하기'를 고르면 학생이 처음 로그인할 때 새 비밀번호를 정하지 않아도 됩니다.</div></details>
     <details><summary>잘못 만든 학생 계정을 지울 수 있나요?</summary><div>한 번도 로그인하지 않은 계정만 지울 수 있습니다. 학생 회원 관리에서 '미사용'으로 검색 후 회원 삭제합니다. 지운 아이디는 다시 쓸 수 없습니다.</div></details>
     <details><summary>담임인데 우리반이 안 보여요.</summary><div>학교관리자가 학교 관리 › 담임 배정 관리에서 배정해야 보입니다. 배정 조건은 EPKI 등록, 주소속 교사, 다른 학급 담임이 아닐 것입니다. 학생 명단이 SIS와 다르면 담임이 우리반 관리 › 학생관리에서 '배정정보 불러오기'를 누릅니다.</div></details>
     <details><summary>관리자가 두 명인데 계정 하나를 같이 써도 되나요?</summary><div>안 됩니다. 계정 하나에 OTP는 하나만 등록되어, 관리자마다 계정을 따로 받아야 합니다. 휴대폰을 바꾸면 고객센터에 기존 OTP 삭제를 요청합니다.</div></details>
@@ -441,10 +487,10 @@ html { scroll-behavior: smooth; }
 <section id="files">
   <header><span class="label">자료</span><h2>쓸 자료</h2><p class="lead">자료는 따로 전달합니다.</p></header>
   <div class="files">
-    <div class="file"><div><b>발표 자료 (30장, 발표자 노트 포함)</b><br><code>AIEP첫걸음_기능안내·계정관리_연수자료.pptx</code></div><span class="status ready">준비됨</span></div>
+    <div class="file"><div><b>발표 자료 (37장, 발표자 노트 포함)</b><br><code>AIEP첫걸음_기능안내·계정관리_연수자료.pptx</code></div><span class="status ready">준비됨</span></div>
     <div class="file"><div><b>이 안내의 PDF판</b> (인쇄·메신저 전달용)<br><code>AIEP_강사용_운영안내.pdf</code></div><a class="status ready" href="aiep-instructor-guide.pdf" download="AIEP_강사용_운영안내.pdf" style="text-decoration:none">PDF 내려받기</a></div>
     <div class="file"><div><b>참석자 안내 페이지</b> (연수 전 가입 안내 · 실습 순서 · 계정관리 체크리스트)<br><code>gwond.net/aiep</code></div><span class="status wait">공개 예정</span></div>
-    <div class="file"><div><b>근거 매뉴얼</b> (AIEP 헬프센터 › 이용자매뉴얼에도 있음)<br>교사 v7.0 · 학교관리자 v6.0 · 학생(초등·중등) v7.0 · SIS 관리자 · 수업툴킷 v1.0</div><span class="status ready">공문 첨부</span></div>
+    <div class="file"><div><b>근거 자료</b><br>AIEP 매뉴얼(교사 v7.0 · 학교관리자 v6.0 · 학생 v7.0 · SIS 관리자 · 수업툴킷 v1.0, 헬프센터에도 있음) · 강원교육청 「2026 AIEP 운영 계획」·「활용 안내」(2026. 9.)</div><span class="status ready">공문 첨부</span></div>
   </div>
   <div class="note"><b>아직 확인 중인 것</b>자료의 화면 그림 중 첫 화면·로그인·메인화면은 강원 화면이고, 나머지는 다른 시도 매뉴얼 화면입니다(그림마다 표시). 강원 화면으로 바꾸는 중입니다. 강원에서 학적관리(진급·전출) 메뉴를 쓸 수 있는지도 확인 중입니다. 확인되면 이 안내를 고쳐 다시 알려 드립니다.</div>
 </section>
