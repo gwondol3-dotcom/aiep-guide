@@ -211,7 +211,7 @@ html { scroll-behavior: smooth; }
 </section>
 
 <section id="basics">
-  <header><span class="label">먼저 알기</span><h2>강사가 꼭 구분해 설명할 두 가지</h2><p class="lead">매뉴얼에는 없고 강원교육청 공문(2026. 9. 「AIEP 운영 계획」·「활용 안내」)에만 있는 내용입니다. 참석자가 가장 많이 헷갈립니다.</p></header>
+  <header><span class="label">먼저 알기</span><h2>강사가 꼭 구분해 설명할 세 가지</h2><p class="lead">AIEP와 강원아이로, 관리자 계정과 교사 계정은 매뉴얼에는 없고 강원교육청 공문(2026. 9. 「AIEP 운영 계획」·「활용 안내」)에만 있는 내용입니다. 클래스와 우리반은 매뉴얼 여러 권에 흩어져 있어 정리했습니다. 참석자가 가장 많이 헷갈립니다.</p></header>
   <div class="table-wrap"><table>
     <thead><tr><th>구분</th><th>AIEP (10개 시도 공동개발)</th><th>강원아이로 AI-ro (강원 특화)</th></tr></thead>
     <tbody>
@@ -237,6 +237,20 @@ html { scroll-behavior: smooth; }
     </div>
   </div>
   <div class="note warn"><b>교사 계정으로는 안 되는 일</b>학기 등록, 교사 승인, 학생 계정 만들기, 담임 배정. 참석자가 이 문제로 막히면 "학교 계정관리자에게 부탁할 일"로 정리해 주세요.</div>
+  <h3 id="classvsban" style="margin-top:8px">클래스와 우리반(학급)의 차이 <span style="font-size:.85rem;font-weight:500;color:var(--muted)">교사·학교관리자·SIS·학생 매뉴얼 비교</span></h3>
+  <div class="table-wrap"><table>
+    <thead><tr><th>구분</th><th>클래스 (교과 클래스)</th><th>우리반 (학급)</th></tr></thead>
+    <tbody>
+      <tr><td class="k">만들기</td><td><b>교사가 직접.</b> 이름(30자)만 넣고 몇 개든. 과목·시간표 설정 없음 (강원: 학기 등록이 먼저)</td><td>학생 등록·진급·전입 때 학적의 학년·반으로 <b>자동 생성</b>. SIS 학급 관리에서도 생성</td></tr>
+      <tr><td class="k">맡는 교사</td><td>만든 교사(담당교사, 변경 가능) + 부교사 여러 명</td><td>학교관리자가 배정한 <b>담임 1명</b>(EPKI·주소속·다른 학급 담임 아님) + 부담임. 한 교사는 한 학급만</td></tr>
+      <tr><td class="k">학생</td><td><b>교사가 골라 배정·해제.</b> 우리학교 학생을 학년·반·이름으로 찾음. 여러 반 섞기 가능</td><td>같은 학년·반 학생이 <b>자동 배정</b>. SIS와 다르면 담임이 우리반 관리 › 학생관리 › <b>배정정보 불러오기</b></td></tr>
+      <tr><td class="k">기능</td><td>자료 · 과제 · 누가기록(교과) · LMS 1개 연결 · 수업꾸러미</td><td>알림 · 누가기록(담임) 뿐. <b>자료·과제 없음</b></td></tr>
+      <tr><td class="k">보이는 곳</td><td>만든 교사·부교사의 내 클래스, 배정 학생</td><td>담임에게만 '우리반'·'우리반 관리' 메뉴와 메인화면 우리반 영역</td></tr>
+      <tr><td class="k">학생 화면</td><td>나의 클래스 › 교과 클래스 카드 (자료·과제·메모·꾸러미)</td><td>나의 클래스 › 우리반 클래스 카드 (학급 알림, 우리반 친구들)</td></tr>
+      <tr><td class="k">이어지는 곳</td><td colspan="2">클래스 누가기록을 <b>공개</b>로 두면 담임이 우리반 › 누가기록 › '교과 기록'에서 봄. 학생 비밀번호는 담임(우리반 관리)·교과 교사(클래스 관리) 모두 변경 가능</td></tr>
+    </tbody>
+  </table></div>
+  <div class="note info"><b>아직 확인 중</b>클래스 안의 '학급알림'과 담임의 우리반 알림이 같은 것인지, SIS의 '수업'이 AIEP '클래스'와 같은 것인지는 매뉴얼에 나와 있지 않습니다. 질문이 나오면 "확인 중"으로 답해 주세요.</div>
 </section>
 
 <section id="schedule">
@@ -334,7 +348,7 @@ html { scroll-behavior: smooth; }
         <li>클래스명 예시를 화면에 띄우기: <b>연수용 5학년 사회 클래스</b></li>
         <li>클래스홈 › 자료 › 자료올리기, 과제 › 과제등록(제출 기간) 시연</li>
         <li>실습 미션 장(PPT 19)을 띄워 두고 10분간 실습</li>
-        <li>마지막 2분: 내 클래스와 우리반 차이(PPT 20)</li>
+        <li>마지막 2분: <b>클래스와 우리반 차이(PPT 20)</b> — "클래스는 내가 여는 수업 방, 우리반은 학교가 만드는 반". 우리반에는 자료·과제가 없어 담임도 수업은 클래스에서 한다는 점을 꼭 짚기 (<a href="#classvsban">위 표</a>)</li>
       </ul>
       <div class="say"><b>말하기 요지</b>다음 시간 수업 설계는 지금 만든 이 클래스에서 합니다. 이름만 넣어도 클래스가 만들어집니다.</div></div>
       <div><span class="role">보조강사</span><ul>
@@ -477,6 +491,7 @@ html { scroll-behavior: smooth; }
     <details><summary>새 학년마다 학생 계정을 새로 만드나요?</summary><div>아니요. 학생 계정은 졸업까지 하나이며, 진급 처리로 이어 씁니다. 신입생 일괄 등록은 지난 학년도 진급·전출 처리가 끝난 뒤에 됩니다.</div></details>
     <details><summary>학생 처음 비밀번호는 무엇인가요?</summary><div>아이디 앞부분 + 학년 + 출석번호입니다. 예) 3학년 5번 kw.kim1234@gwedu.kr → kw.kim123435. 복잡하므로 학교 계정관리자의 비밀번호 일괄 변경을 강력히 권합니다. 비밀번호 변경 때 '재설정 생략하기'를 고르면 학생이 처음 로그인할 때 새 비밀번호를 정하지 않아도 됩니다.</div></details>
     <details><summary>잘못 만든 학생 계정을 지울 수 있나요?</summary><div>한 번도 로그인하지 않은 계정만 지울 수 있습니다. 학생 회원 관리에서 '미사용'으로 검색 후 회원 삭제합니다. 지운 아이디는 다시 쓸 수 없습니다.</div></details>
+    <details><summary>우리반에서 자료나 과제를 올릴 수 없어요.</summary><div>우리반에는 알림과 누가기록만 있습니다(마이페이지 › 화면 설정 › 우리반설정에도 이 두 가지뿐). 클래스를 하나 만들어 우리 반 학생을 배정한 뒤 자료·과제를 올립니다.</div></details>
     <details><summary>담임인데 우리반이 안 보여요.</summary><div>학교관리자가 학교 관리 › 담임 배정 관리에서 배정해야 보입니다. 배정 조건은 EPKI 등록, 주소속 교사, 다른 학급 담임이 아닐 것입니다. 학생 명단이 SIS와 다르면 담임이 우리반 관리 › 학생관리에서 '배정정보 불러오기'를 누릅니다.</div></details>
     <details><summary>관리자가 두 명인데 계정 하나를 같이 써도 되나요?</summary><div>안 됩니다. 계정 하나에 OTP는 하나만 등록되어, 관리자마다 계정을 따로 받아야 합니다. 휴대폰을 바꾸면 고객센터에 기존 OTP 삭제를 요청합니다.</div></details>
     <details><summary>전근 가는 선생님 계정은 어떻게 하나요?</summary><div>학교관리자가 탈퇴시킬 수 없습니다. 본인이 로그인해서 직접 탈퇴하도록 미리 안내합니다.</div></details>
