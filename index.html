@@ -204,9 +204,9 @@ html { scroll-behavior: smooth; }
     <p>다음 순서(통합학습창 수업 설계·업무 비서, 고등은 진학컨설팅)와 마지막 순서(AI 서·논술형 평가)가 모두 AIEP 안에서 진행됩니다. 이 시간에 로그인이 안 되면 뒤 100분이 막힙니다.</p>
   </div>
   <ul class="goals">
+    <li><span>교사·학생 계정이 만들어지는 길과 학년 초 계정관리 순서를 안다.</span></li>
     <li><span>gwedu.kr에 로그인하고 메뉴 5개(내 클래스·우리반·학습콘텐츠·헬프센터·마이페이지)의 쓰임을 안다.</span></li>
     <li><span>내 클래스를 만들고 자료 1개, 과제 1개를 올린다.</span></li>
-    <li><span>교사·학생 계정이 만들어지는 길과 학년 초 계정관리 순서를 안다.</span></li>
   </ul>
 </section>
 
@@ -271,18 +271,18 @@ html { scroll-behavior: smooth; }
 </section>
 
 <section id="flow">
-  <header><span class="label">진행</span><h2>50분 진행 순서</h2><p class="lead">앞 30분은 참석자가 직접 해 보고, 이어서 12분은 학교관리자 화면을 시연하고, 마지막 5분은 학교에 돌아가서 할 순서를 안내합니다. 막대를 누르면 그 단계로 이동합니다.</p></header>
+  <header><span class="label">진행</span><h2>50분 진행 순서</h2><p class="lead">소개 뒤 12분은 학교관리자 화면을 시연해 계정과 학기가 어디서 오는지 보여 주고, 이어서 30분은 참석자가 로그인부터 클래스 만들기까지 직접 해 봅니다. 마지막 5분은 학교에 돌아가서 할 순서를 안내합니다. 막대를 누르면 그 단계로 이동합니다.</p></header>
   <div class="ruler" aria-label="50분 진행 막대">
     <div class="bar">
       <a href="#s1" class="lec" data-n="1" style="flex:3">열기</a>
-      <a href="#s2" class="lab" data-n="2" style="flex:7">로그인</a>
-      <a href="#s3" class="lec" data-n="3" style="flex:8">메뉴</a>
-      <a href="#s4" class="lab" data-n="4" style="flex:15">클래스 만들기 실습</a>
-      <a href="#s5" class="demo" data-n="5" style="flex:12">계정 관리 시연</a>
+      <a href="#s5" class="demo" data-n="2" style="flex:12">계정 관리 시연</a>
+      <a href="#s2" class="lab" data-n="3" style="flex:7">로그인</a>
+      <a href="#s3" class="lec" data-n="4" style="flex:8">메뉴</a>
+      <a href="#s4" class="lab" data-n="5" style="flex:15">클래스 만들기 실습</a>
       <a href="#s6" class="lec" data-n="6" style="flex:5">활용 순서·정리</a>
     </div>
     <div class="ticks" aria-hidden="true">
-      <span style="left:0">0′</span><span style="left:6%">3′</span><span style="left:20%">10′</span><span style="left:36%">18′</span><span style="left:66%">33′</span><span style="left:90%">45′</span><span style="left:100%">50′</span>
+      <span style="left:0">0′</span><span style="left:6%">3′</span><span style="left:30%">15′</span><span style="left:44%">22′</span><span style="left:60%">30′</span><span style="left:90%">45′</span><span style="left:100%">50′</span>
     </div>
     <div class="legend"><span><i style="background:var(--tint-2)"></i>강의·따라 하기</span><span><i style="background:var(--accent)"></i>참석자 실습</span><span><i style="background:var(--peri)"></i>강사 시연</span></div>
   </div>
@@ -298,14 +298,38 @@ html { scroll-behavior: smooth; }
       </ul>
       <div class="say"><b>말하기 요지</b>오늘 만든 계정과 클래스를 다음 두 시간에도 그대로 씁니다. 지금 로그인이 안 되는 분은 손을 들어 주세요.</div></div>
       <div><span class="role">보조강사</span><ul>
-        <li>손 든 분 자리를 기억하고, 2단계 시작과 함께 바로 가서 돕기</li>
+        <li>손 든 분 자리를 기억해 두었다가, <b>2단계 시연 동안</b> 그 자리로 가서 조용히 로그인을 미리 도와 3단계 실습 전에 해결하기</li>
         <li>노트북 전원·와이파이 연결 상태 둘러보기</li>
       </ul></div>
     </div>
   </article>
 
+  <article class="stage" id="s5">
+    <div class="stage-head"><span class="time">3′–15′</span><h3>2. 학교 계정 관리 (학기 등록 포함)</h3><div class="chips"><span class="chip">PPT 5–19</span><span class="chip">시연</span></div></div>
+    <div class="roles">
+      <div><span class="role">주강사</span><ul>
+        <li>계정이 만들어지는 길: 교육청이 학교관리자 계정 배부 → 교사는 직접 가입 후 승인 → <b>학생은 학교관리자가 생성</b></li>
+        <li><b>관리자 계정 vs 교사 계정(PPT 7–8)</b>: 학기 등록·교사 승인·학생 계정·담임 배정은 관리자 계정(adm.gwedu.kr)에서만. 교사 계정은 클래스 운영과 내 클래스 학생 관리</li>
+        <li><b>학기 등록(PPT 9–10)</b>: 관리자 페이지 › 학사정보 관리 이동 › 학사 일정 관리 › 학기 정보 추가. <b>학사 일정 관리에서 한 일(학기 정보, 상세 일정 등록·삭제)은 AIEP 포털에 다음 날 오전 반영</b>(강원 화면 안내 문구로 확인). 학기는 지우지 말고 수정, 삭제한 일정은 복구 불가</li>
+        <li>관리자 계정: gwedu.kr 관리자 버튼 → adm.gwedu.kr, 아이디·처음 비밀번호는 교육청 관리자 계정 안내 공문. OTP 계정당 1개, 공유 불가</li>
+        <li>교사 승인·반려, 전근·퇴직 교사는 본인 직접 탈퇴</li>
+        <li>학생 계정 개별·일괄 등록. 강원 학생 아이디 = 이름 이니셜+성+숫자@gwedu.kr(예: kw.kim1234@gwedu.kr), 처음 비밀번호 = 아이디 앞부분+학년+출석번호(kw.kim123435) → <b>일괄 변경 강력 추천</b></li>
+        <li>규칙 4가지: 졸업까지 계정 하나 / 쓴 계정 삭제 불가 / 전출 즉시 사용 불가 / 신입생 등록은 진급 처리 뒤</li>
+        <li>학생 비밀번호 바꾸기(담임·교과), 담임 배정 조건</li>
+        <li><b>학교가 할 일(PPT 18)</b>: 학교운영위원회 심의(학습지원 소프트웨어), 개인정보 동의서·법정대리인 위임장 취합 보관 → 학년 초 체크리스트(PPT 19)</li>
+      </ul>
+      <div class="say"><b>말하기 요지</b>실습 전에 우리 학교 계정과 학기가 어디서 오는지부터 봅니다. 이게 되어 있어야 이어서 로그인하고 클래스를 만들 수 있습니다. 학교관리자 한 분이 막히면 학교 전체 수업이 멈춥니다. 관리자가 아닌 선생님도 누구에게 무엇을 부탁할지 알아 두시면 됩니다.</div></div>
+      <div><span class="role">보조강사</span><ul>
+        <li>참석자 중 학교 계정관리자가 있는지 손으로 확인해 주강사에게 알리기</li>
+        <li>1단계에서 손 든 분(가입·승인·비밀번호 걱정) 자리로 가서 로그인 미리 돕기 (시연은 귀로 듣게)</li>
+        <li>계정관리자의 개별 질문은 메모해 두었다가 휴식 시간에 답하기</li>
+      </ul></div>
+    </div>
+    <div class="screens"><span class="role">화면 보기</span><div class="shots"><figure class="shot"><a href="img/26.jpg" target="_blank" rel="noopener"><img src="img/26.jpg" alt="학사정보 관리 › 학사 일정 관리: 오른쪽 위 '학기 정보 설정'" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>학사정보 관리 › 학사 일정 관리: 오른쪽 위 '학기 정보 설정'</figcaption></figure><figure class="shot"><a href="img/27.jpg" target="_blank" rel="noopener"><img src="img/27.jpg" alt="학기 정보 추가 → 제목·시작일·마감일·코드 입력" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>학기 정보 추가 → 제목·시작일·마감일·코드 입력</figcaption></figure><figure class="shot"><a href="img/21.jpg" target="_blank" rel="noopener"><img src="img/21.jpg" alt="관리자포털 OTP 등록: 앱으로 QR 찍기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>관리자포털 OTP 등록: 앱으로 QR 찍기</figcaption></figure><figure class="shot"><a href="img/22.jpg" target="_blank" rel="noopener"><img src="img/22.jpg" alt="회원관리 › 교사 승인 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>회원관리 › 교사 승인 관리</figcaption></figure><figure class="shot"><a href="img/23.jpg" target="_blank" rel="noopener"><img src="img/23.jpg" alt="회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록</figcaption></figure><figure class="shot"><a href="img/24.jpg" target="_blank" rel="noopener"><img src="img/24.jpg" alt="일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)</figcaption></figure><figure class="shot"><a href="img/25.jpg" target="_blank" rel="noopener"><img src="img/25.jpg" alt="학교 관리 › 담임 배정 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>학교 관리 › 담임 배정 관리</figcaption></figure></div></div>
+  </article>
+
   <article class="stage" id="s2">
-    <div class="stage-head"><span class="time">3′–10′</span><h3>2. 접속·로그인</h3><div class="chips"><span class="chip">PPT 5–8</span><span class="chip lab">실습 ①</span></div></div>
+    <div class="stage-head"><span class="time">15′–22′</span><h3>3. 접속·로그인</h3><div class="chips"><span class="chip">PPT 20–23</span><span class="chip lab">실습 ①</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
         <li>가입 조건: 교원만, 민간·공인인증 후 <b>학교 계정관리자 승인</b>을 받아야 사용. 교사 아이디 = <b>NEIS ID@gwedu.kr</b></li>
@@ -324,17 +348,17 @@ html { scroll-behavior: smooth; }
   </article>
 
   <article class="stage" id="s3">
-    <div class="stage-head"><span class="time">10′–18′</span><h3>3. 메인화면과 메뉴, 수업도구</h3><div class="chips"><span class="chip">PPT 9–11</span><span class="chip">따라 하기</span></div></div>
+    <div class="stage-head"><span class="time">22′–30′</span><h3>4. 메인화면과 메뉴, 수업도구</h3><div class="chips"><span class="chip">PPT 24–26</span><span class="chip">따라 하기</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
         <li>메뉴 5개를 하나씩 눌러 보기 (우리반은 담임에게만 보임)</li>
         <li>메인화면: 즐겨찾는 수업도구(최대 3개), 일정 N 표시, 클래스 순서 설정, 도구 설정</li>
         <li>수업도구(툴킷) 2~3분 시연: 메인화면 <b>오른쪽 아래 ToolKit 버튼</b> → 타이머 열기, 별(☆)로 즐겨찾기</li>
-        <li><b>PPT 11: 수업도구는 세 갈래</b> — ① 툴킷(교실 도구 13종, 로그인 없음, 명단 서버 전송 없음) ② 연계 서비스(구글·네이버 LMS, 캔바, 미리캔버스, 띵커벨, 퀴즈앤, 출판사 8종을 AIEP 계정 하나로) ③ 수업꾸러미(다음 시간). 장면별 활용표는 안내 페이지로 넘기기</li>
+        <li><b>PPT 26: 수업도구는 세 갈래</b> — ① 툴킷(교실 도구 13종, 로그인 없음, 명단 서버 전송 없음) ② 연계 서비스(구글·네이버 LMS, 캔바, 미리캔버스, 띵커벨, 퀴즈앤, 출판사 8종을 AIEP 계정 하나로) ③ 수업꾸러미(다음 시간). 장면별 활용표는 안내 페이지로 넘기기</li>
       </ul>
       <div class="say"><b>말하기 요지</b>수업도구는 설치 없이 브라우저에서 바로 씁니다. 캔바나 띵커벨도 학생이 따로 가입하지 않고 AIEP 계정으로 바로 들어갑니다. 내일 수업에 바로 쓸 수 있는 기능부터 보여 드릴게요.</div></div>
       <div><span class="role">보조강사</span><ul>
-        <li>2단계에서 늦은 분 로그인 마무리 돕기</li>
+        <li>3단계에서 늦은 분 로그인 마무리 돕기</li>
         <li>수업꾸러미 저작 질문이 나오면 "다음 시간에 다룹니다"로 안내</li>
         <li>"내가 쓰던 사이트도 넣을 수 있나요?" → 마이페이지 › 수업도구 설정 › 수업도구 추가. 단 <b>로그인 연동(SSO)은 안 됨</b></li>
       </ul></div>
@@ -352,49 +376,25 @@ html { scroll-behavior: smooth; }
   </article>
 
   <article class="stage" id="s4">
-    <div class="stage-head"><span class="time">18′–33′</span><h3>4. 내 클래스 만들기와 운영</h3><div class="chips"><span class="chip">PPT 12–20</span><span class="chip lab">실습 ②</span></div></div>
+    <div class="stage-head"><span class="time">30′–45′</span><h3>5. 내 클래스 만들기와 운영</h3><div class="chips"><span class="chip">PPT 27–35</span><span class="chip lab">실습 ②</span></div></div>
     <div class="roles">
       <div><span class="role">주강사</span><ul>
-        <li><b>먼저(PPT 13)</b>: "현재 진행중인 학기정보가 없어 클래스 만들기가 불가능합니다" 알림이 뜨면 그 학교에 학기가 등록되지 않은 것. 교사 계정으로는 해결 불가 → 옆 선생님 화면으로 따라 하기</li>
+        <li><b>먼저(PPT 28)</b>: "현재 진행중인 학기정보가 없어 클래스 만들기가 불가능합니다" 알림이 뜨면 그 학교에 학기가 등록되지 않은 것. <b>2단계에서 본 학기 등록</b>과 이어서 설명. 교사 계정으로는 해결 불가 → 옆 선생님 화면으로 따라 하기</li>
         <li>내 클래스 › 클래스 만들기 4단계: 안내 확인 → <b>직접 만들기</b> → 클래스명(30자)·소개(200자) → 학생 배정은 건너뛰고 만들기</li>
         <li>클래스명 예시를 화면에 띄우기: <b>연수용 5학년 사회 클래스</b></li>
         <li>클래스홈 › 자료 › 자료올리기, 과제 › 과제등록(제출 기간) 시연</li>
-        <li>실습 미션 장(PPT 19)을 띄워 두고 10분간 실습</li>
-        <li>마지막 2분: <b>클래스와 우리반 차이(PPT 20)</b> — "클래스는 내가 여는 수업 방, 우리반은 학교가 만드는 반". 우리반에는 자료·과제가 없어 담임도 수업은 클래스에서 한다는 점을 꼭 짚기 (<a href="#classvsban">위 표</a>)</li>
+        <li>실습 미션 장(PPT 34)을 띄워 두고 10분간 실습</li>
+        <li>마지막 2분: <b>클래스와 우리반 차이(PPT 35)</b> — "클래스는 내가 여는 수업 방, 우리반은 학교가 만드는 반". 우리반에는 자료·과제가 없어 담임도 수업은 클래스에서 한다는 점을 꼭 짚기 (<a href="#classvsban">위 표</a>)</li>
       </ul>
       <div class="say"><b>말하기 요지</b>다음 시간 수업 설계는 지금 만든 이 클래스에서 합니다. 이름만 넣어도 클래스가 만들어집니다.</div></div>
       <div><span class="role">보조강사</span><ul>
         <li>자리를 돌며 미션 4개(클래스·자료·과제·메인화면 확인) 확인</li>
         <li>빨리 끝난 분께 '더 해보기' 안내: 클래스 알림, 아이콘, 부교사 등록 위치</li>
-        <li>LMS 연결은 클래스 만든 뒤 <b>15분</b>이 지나야 된다고 안내. 구글 클래스룸·웨일 클래스가 LMS 관리에 안 보이면 마이페이지 › 수업도구 설정에서 먼저 켜기, 고른 뒤 <b>[저장]</b>까지 (PPT 39). "구글 클래스룸에 학생이 없어요" → 구글은 학생을 따로 초대해야 함</li>
-        <li>학기 알림이 뜬 분의 <b>학교 이름을 메모</b>해 두었다가 5단계 학기 등록 설명 때 짚기</li>
+        <li>LMS 연결은 클래스 만든 뒤 <b>15분</b>이 지나야 된다고 안내. 구글 클래스룸·웨일 클래스가 LMS 관리에 안 보이면 마이페이지 › 수업도구 설정에서 먼저 켜기, 고른 뒤 <b>[저장]</b>까지 (PPT 39). "구글 클래스룸에 학생이 없어요" → 구글 클래스룸 학생 초대 창의 <b>[SIS에서 가져오기]</b>로 학생 계정을 불러와 초대</li>
+        <li>학기 알림이 뜬 분께는 <b>2단계에서 본 학기 등록</b>(학교 계정관리자, 다음 날 오전 반영)을 다시 짚어 주고, 오늘은 옆 선생님 화면으로 따라 하게 하기</li>
       </ul></div>
     </div>
     <div class="screens"><span class="role">화면 보기</span><div class="shots"><figure class="shot"><a href="img/15.jpg" target="_blank" rel="noopener"><img src="img/15.jpg" alt="클래스 만들기에서 학기가 없을 때 뜨는 알림" loading="lazy"></a><figcaption><span class="src gw">강원 화면</span>클래스 만들기에서 학기가 없을 때 뜨는 알림</figcaption></figure><figure class="shot"><a href="img/06.jpg" target="_blank" rel="noopener"><img src="img/06.jpg" alt="① 안내 확인 → 다음" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>① 안내 확인 → 다음</figcaption></figure><figure class="shot"><a href="img/07.jpg" target="_blank" rel="noopener"><img src="img/07.jpg" alt="② 만들기 방식: 오늘은 직접 만들기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>② 만들기 방식: 오늘은 <b>직접 만들기</b></figcaption></figure><figure class="shot"><a href="img/08.jpg" target="_blank" rel="noopener"><img src="img/08.jpg" alt="③ 클래스명(30자)·소개(200자)" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>③ 클래스명(30자)·소개(200자)</figcaption></figure><figure class="shot"><a href="img/09.jpg" target="_blank" rel="noopener"><img src="img/09.jpg" alt="④ 학생 배정: 오늘은 건너뛰고 만들기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>④ 학생 배정: 오늘은 건너뛰고 만들기</figcaption></figure><figure class="shot"><a href="img/10.jpg" target="_blank" rel="noopener"><img src="img/10.jpg" alt="클래스홈: 자료 · 과제 · 누가기록 탭" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>클래스홈: 자료 · 과제 · 누가기록 탭</figcaption></figure><figure class="shot"><a href="img/11.jpg" target="_blank" rel="noopener"><img src="img/11.jpg" alt="자료 올리기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>자료 올리기</figcaption></figure><figure class="shot"><a href="img/12.jpg" target="_blank" rel="noopener"><img src="img/12.jpg" alt="과제 등록: 아래쪽에서 제출 기간 설정" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>과제 등록: 아래쪽에서 제출 기간 설정</figcaption></figure><figure class="shot"><a href="img/14.jpg" target="_blank" rel="noopener"><img src="img/14.jpg" alt="우리반 홈: 담임에게만 보임" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>우리반 홈: 담임에게만 보임</figcaption></figure></div></div>
-  </article>
-
-  <article class="stage" id="s5">
-    <div class="stage-head"><span class="time">33′–45′</span><h3>5. 학교 계정 관리</h3><div class="chips"><span class="chip">PPT 21–35</span><span class="chip">시연</span></div></div>
-    <div class="roles">
-      <div><span class="role">주강사</span><ul>
-        <li>계정이 만들어지는 길: 교육청이 학교관리자 계정 배부 → 교사는 직접 가입 후 승인 → <b>학생은 학교관리자가 생성</b></li>
-        <li><b>관리자 계정 vs 교사 계정(PPT 23–24)</b>: 학기 등록·교사 승인·학생 계정·담임 배정은 관리자 계정(adm.gwedu.kr)에서만. 교사 계정은 클래스 운영과 내 클래스 학생 관리</li>
-        <li><b>학기 등록(PPT 25–26)</b>: 관리자 페이지 › 학사정보 관리 이동 › 학사 일정 관리 › 학기 정보 추가. <b>학사 일정 관리에서 한 일(학기 정보, 상세 일정 등록·삭제)은 AIEP 포털에 다음 날 오전 반영</b>(강원 화면 안내 문구로 확인). 학기는 지우지 말고 수정, 삭제한 일정은 복구 불가</li>
-        <li>관리자 계정: gwedu.kr 관리자 버튼 → adm.gwedu.kr, 아이디·처음 비밀번호는 교육청 관리자 계정 안내 공문. OTP 계정당 1개, 공유 불가</li>
-        <li>교사 승인·반려, 전근·퇴직 교사는 본인 직접 탈퇴</li>
-        <li>학생 계정 개별·일괄 등록. 강원 학생 아이디 = 이름 이니셜+성+숫자@gwedu.kr(예: kw.kim1234@gwedu.kr), 처음 비밀번호 = 아이디 앞부분+학년+출석번호(kw.kim123435) → <b>일괄 변경 강력 추천</b></li>
-        <li>규칙 4가지: 졸업까지 계정 하나 / 쓴 계정 삭제 불가 / 전출 즉시 사용 불가 / 신입생 등록은 진급 처리 뒤</li>
-        <li>학생 비밀번호 바꾸기(담임·교과), 담임 배정 조건</li>
-        <li><b>학교가 할 일(PPT 34)</b>: 학교운영위원회 심의(학습지원 소프트웨어), 개인정보 동의서·법정대리인 위임장 취합 보관 → 학년 초 체크리스트(PPT 35)</li>
-      </ul>
-      <div class="say"><b>말하기 요지</b>학교관리자 한 분이 막히면 학교 전체 수업이 멈춥니다. 관리자가 아닌 선생님도 누구에게 무엇을 부탁할지 알아 두시면 됩니다.</div></div>
-      <div><span class="role">보조강사</span><ul>
-        <li>참석자 중 학교 계정관리자가 있는지 손으로 확인해 주강사에게 알리기</li>
-        <li>4단계 미완료자 개별 지원 계속 (시연은 귀로 듣게)</li>
-        <li>계정관리자의 개별 질문은 메모해 두었다가 휴식 시간에 답하기</li>
-      </ul></div>
-    </div>
-    <div class="screens"><span class="role">화면 보기</span><div class="shots"><figure class="shot"><a href="img/26.jpg" target="_blank" rel="noopener"><img src="img/26.jpg" alt="학사정보 관리 › 학사 일정 관리: 오른쪽 위 '학기 정보 설정'" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>학사정보 관리 › 학사 일정 관리: 오른쪽 위 '학기 정보 설정'</figcaption></figure><figure class="shot"><a href="img/27.jpg" target="_blank" rel="noopener"><img src="img/27.jpg" alt="학기 정보 추가 → 제목·시작일·마감일·코드 입력" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>학기 정보 추가 → 제목·시작일·마감일·코드 입력</figcaption></figure><figure class="shot"><a href="img/21.jpg" target="_blank" rel="noopener"><img src="img/21.jpg" alt="관리자포털 OTP 등록: 앱으로 QR 찍기" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>관리자포털 OTP 등록: 앱으로 QR 찍기</figcaption></figure><figure class="shot"><a href="img/22.jpg" target="_blank" rel="noopener"><img src="img/22.jpg" alt="회원관리 › 교사 승인 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>회원관리 › 교사 승인 관리</figcaption></figure><figure class="shot"><a href="img/23.jpg" target="_blank" rel="noopener"><img src="img/23.jpg" alt="회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>회원관리 › 학생 회원 관리: 회원 등록 · 일괄 등록</figcaption></figure><figure class="shot"><a href="img/24.jpg" target="_blank" rel="noopener"><img src="img/24.jpg" alt="일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>일괄 등록: 아이디 생성 → 등록 (처음 비밀번호 안내)</figcaption></figure><figure class="shot"><a href="img/25.jpg" target="_blank" rel="noopener"><img src="img/25.jpg" alt="학교 관리 › 담임 배정 관리" loading="lazy"></a><figcaption><span class="src man">매뉴얼 화면 · 강원과 같음</span>학교 관리 › 담임 배정 관리</figcaption></figure></div></div>
   </article>
 
   <article class="stage" id="s6">
@@ -404,7 +404,7 @@ html { scroll-behavior: smooth; }
         <li><b>PPT 36: 교사의 한 학기 순서 9단계</b>를 1분 안에 짚기 — 가입·승인 → <b>내 환경 맞추기</b> → 클래스·학생 → 수업 운영 → <b>누가기록</b> → 우리반 → 학생 계정 → 내 자료 → 학기 끝. 노란 두 칸이 오늘 못 다룬 부분</li>
         <li><b>PPT 37 처음 10분</b>: 마이페이지 › 내 환경 설정 › 화면 설정. 클래스에 자료·과제·누가기록 메뉴가 안 보이면 클래스설정부터. 토글 뒤 [변경]·[저장]</li>
         <li><b>PPT 38 수업 운영</b>: 수업일을 정하면 그날 학생에게 보임, 학생 이름 옆 '제출완료' → 제출 과제 확인·평가, 엑셀 다운로드</li>
-        <li><b>PPT 39 구글 클래스룸·웨일 클래스 연결</b>: ① 마이페이지 › 내 환경 설정 › 수업도구 설정에서 LMS 켜기 → ② 클래스 만든 뒤 15분 → ③ 클래스 관리 › LMS 관리 › [연결하기] → ④ 1개 고르고 <b>[저장]</b>. 학생은 클래스 카드·상세·수업 기록의 로고만 누르면 이동. 구글은 국외 이전 동의 필요. <b>연결하면 두 LMS 모두 교사 계정에 수업이 저절로 생기지만, 학생은 웨일 클래스만 저절로 들어오고 구글 클래스룸은 따로 초대해야 함</b>(강원에서 해 봄)</li>
+        <li><b>PPT 39 구글 클래스룸·웨일 클래스 연결</b>: ① 마이페이지 › 내 환경 설정 › 수업도구 설정에서 LMS 켜기 → ② 클래스 만든 뒤 15분 → ③ 클래스 관리 › LMS 관리 › [연결하기] → ④ 1개 고르고 <b>[저장]</b>. 학생은 클래스 카드·상세·수업 기록의 로고만 누르면 이동. 구글은 국외 이전 동의 필요. <b>연결하면 두 LMS 모두 교사 계정에 수업이 저절로 생기지만, 학생은 웨일 클래스만 저절로 들어오고 구글 클래스룸은 학생 초대 창의 [SIS에서 가져오기]로 불러와 초대</b>(강원에서 해 봄)</li>
         <li><b>PPT 40 누가기록</b>: 처음에는 <b>비공개</b>. 교과 교사가 '공개'로 바꾸면 담임이 우리반 › 누가기록 › [교과 기록] 탭에서 봄. 담임기록 500자. "학교에서 공개 여부를 미리 정하세요"</li>
         <li><b>PPT 41</b>: 학생 비밀번호는 교사도 변경(재설정 생략), 학기 끝 클래스는 보관. <b>복구해도 수업·배정 학생은 안 돌아옴</b></li>
         <li>시간이 없으면 PPT 36만 보여 주고 "안내 페이지 '교사 활용 순서 9단계'에 표로 다 있습니다"로 넘기기</li>
@@ -424,7 +424,7 @@ html { scroll-behavior: smooth; }
 </section>
 
 <section id="trouble">
-  <header><span class="label">보조강사용</span><h2>로그인 문제 분류표</h2><p class="lead">2단계에서 가장 많이 생기는 문제입니다. 증상을 보고 바로 대응하세요.</p></header>
+  <header><span class="label">보조강사용</span><h2>로그인 문제 분류표</h2><p class="lead">3단계(로그인)에서 가장 많이 생기는 문제입니다. 증상을 보고 바로 대응하세요.</p></header>
   <div class="table-wrap"><table>
     <thead><tr><th>증상</th><th>원인</th><th>현장 대응</th></tr></thead>
     <tbody>
@@ -445,9 +445,9 @@ html { scroll-behavior: smooth; }
   <header><span class="label">시간 조절</span><h2>늦어지거나 남을 때</h2></header>
   <div class="grid2">
     <div class="box"><h3>늦어지면 줄일 것</h3><ul>
-      <li>3단계 수업도구 시연을 1분으로 (위치만 보여 주기)</li>
-      <li>4단계 과제 내기는 시연만 하고, 실습은 자료 올리기까지</li>
-      <li>5단계는 '계정이 만들어지는 길', '규칙 4가지', '체크리스트' 3장만</li>
+      <li>4단계 수업도구 시연을 1분으로 (위치만 보여 주기)</li>
+      <li>5단계 과제 내기는 시연만 하고, 실습은 자료 올리기까지</li>
+      <li><b>2단계 시연은 12분을 넘기지 않기.</b> 늦어지면 '계정이 만들어지는 길', '규칙 4가지', '체크리스트' 3장만</li>
       <li>나머지 내용은 안내 페이지로 안내</li>
       <li>6단계는 PPT 36(순서 지도)만 보여 주고 37–41은 안내 페이지 '교사 활용 순서 9단계'로</li>
     </ul></div>
@@ -519,7 +519,7 @@ html { scroll-behavior: smooth; }
     <details><summary>캔바·띵커벨에 학생이 따로 가입해야 하나요?</summary><div>아닙니다. AIEP 계정으로 바로 들어갑니다(통합인증). 「활용 안내」 붙임 학생 동의서에 따라 계정 정보가 네이버·띵커벨·퀴즈앤·미리캔버스에 제공되고, 구글·캔바는 국외 이전 동의를 받습니다. 동의하지 않은 학생은 일부 서비스가 제한될 수 있습니다.</div></details>
     <details><summary>툴킷에 넣은 학생 명단이 저장되나요?</summary><div>아닙니다. 명단과 자리배치 결과는 브라우저 안에서만 쓰이고 서버로 보내지 않습니다. 새로고침하면 사라지니 필요하면 인쇄합니다. 한글(HWP) 파일은 안 되고 엑셀·CSV·TXT만 불러옵니다.</div></details>
     <details><summary>LMS 연결 버튼이 안 눌려요.</summary><div>클래스를 만든 뒤 15분이 지나야 연결할 수 있고, 한 클래스에 LMS 하나만 연결됩니다.</div></details>
-    <details><summary>구글 클래스룸이나 웨일 클래스는 어떻게 연결하나요?</summary><div>마이페이지 › 내 환경 설정 › 수업도구 설정 › LMS 사용 설정에서 켜고(교사 130쪽), 클래스 관리 › LMS 관리에서 [연결하기] → 1개 선택 → [저장](47쪽). 클래스 만든 뒤 15분이 지나야 되고 클래스당 1개입니다. 학생은 클래스 카드·클래스 상세·수업 기록의 LMS 로고를 누르면 이동합니다(학생 매뉴얼 25·30·32쪽). LMS 관리 화면에는 웨일클래스·구글 클래스룸이 나옵니다(공문 표현은 구글 에듀+·네이버 웍스). 강원에서 해 보니 연결하면 두 LMS 모두 교사 계정에 수업이 저절로 만들어집니다. 학생은 <b>웨일 클래스에는 저절로 들어오지만 구글 클래스룸에는 들어와 있지 않아</b> 구글 클래스룸에서 따로 초대(수업 코드 등)해야 합니다.</div></details>
+    <details><summary>구글 클래스룸이나 웨일 클래스는 어떻게 연결하나요?</summary><div>마이페이지 › 내 환경 설정 › 수업도구 설정 › LMS 사용 설정에서 켜고(교사 130쪽), 클래스 관리 › LMS 관리에서 [연결하기] → 1개 선택 → [저장](47쪽). 클래스 만든 뒤 15분이 지나야 되고 클래스당 1개입니다. 학생은 클래스 카드·클래스 상세·수업 기록의 LMS 로고를 누르면 이동합니다(학생 매뉴얼 25·30·32쪽). LMS 관리 화면에는 웨일클래스·구글 클래스룸이 나옵니다(공문 표현은 구글 에듀+·네이버 웍스). 강원에서 해 보니 연결하면 두 LMS 모두 교사 계정에 수업이 저절로 만들어집니다. 학생은 <b>웨일 클래스에는 저절로 들어오지만 구글 클래스룸에는 들어와 있지 않아</b> 구글 클래스룸 수업의 <b>학생 초대</b> 창에서 <b>[SIS에서 가져오기]</b>를 누르면 학생 계정(@gwedu.kr)이 이메일 칸에 채워지니, 확인하고 초대합니다. 초대 링크 복사도 됩니다.</div></details>
     <details><summary>클래스에 자료·과제·누가기록 메뉴가 안 보여요.</summary><div>마이페이지 › 내 환경 설정 › 화면 설정 › 클래스설정에서 켜고 [변경]을 누릅니다(교사 매뉴얼 127쪽). 처음에는 세 가지 모두 켜짐(ON)입니다.</div></details>
     <details><summary>학생이 낸 과제는 어디서 보고 평가하나요?</summary><div>과제(또는 자료) 상세의 학생 목록에서 '제출완료'를 누르면 [제출 과제 확인하기] 창에서 보고 평가합니다. 제출 현황은 [엑셀파일다운로드]로 받습니다(31·35쪽).</div></details>
     <details><summary>교과 시간 누가기록을 담임이 볼 수 있나요?</summary><div>누가기록은 처음에 비공개입니다. 교과 교사가 클래스 누가기록을 '공개'로 바꾸면 담임이 우리반 › 누가기록 › [교과 기록] 탭에서 봅니다(36·60쪽). 공개하지 않은 기록은 담임에게 보이지 않습니다.</div></details>
